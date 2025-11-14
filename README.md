@@ -13,5 +13,5 @@ Menjadi developer yang bermanfaat dan berkontribusi untuk masyarakat melalui tek
 
 ## 🌐 Hubungi Saya
 - 📧 Email: [kavindraalister8@gmail.com]
-- 🚀 Media Sosial: [media sosial kamu]
+- 🚀 Media Sosial: [reymalvinalgara]
 - 💻 GitHub: [https://github.com/vindra8](https://github.com/vindra8)
